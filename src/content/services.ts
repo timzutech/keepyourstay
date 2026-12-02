@@ -101,105 +101,43 @@ export const services: Service[] = [
       "Direct booking websites for short-term rentals: availability calendars, booking flows and payment integration, built around the systems you already use.",
   },
   {
-    slug: "booking-calendar-integration",
-    name: "Booking Calendar Integration",
-    short: "Calendar integration",
+    slug: "booking-integrations",
+    name: "Booking Calendar, Payment and PMS Integration",
+    short: "Calendar, payment and PMS integration",
     summary:
-      "Show live availability on your website and keep it in step with the other places you take bookings.",
+      "Live availability, secure card payments and a connection to your property management system, so your website takes bookings without double work.",
     involves:
-      "We connect an availability calendar to your website and synchronise it with your other channels. The method depends on what your systems support: a direct connection through your property management system, a booking tool's own widget, or iCal feeds exchanged between calendars.",
+      "We connect the systems behind your booking website. That usually means three things: an availability calendar kept in step with your other channels, a payment provider so guests can pay deposits and balances by card, and, if you use one, a connection to your property management system (PMS) or channel manager so rates, availability and reservations come from one place. The method depends on what your tools support: a PMS API, an official booking widget or engine, a supported plugin, or iCal feeds exchanged between calendars.",
     whoNeedsIt: [
-      "Owners listing on more than one channel",
-      "Hosts with a website that shows no availability",
-      "Anyone who has had, or worries about, a double booking",
+      "Owners listing on more than one channel who worry about double bookings",
+      "Hosts with a website that shows no availability or takes no payments",
+      "Owners taking direct bookings by bank transfer or invoice",
+      "Property managers whose website and PMS hold separate information",
+      "Anyone about to choose a booking tool or PMS who wants the website considered in that decision",
     ],
     problem:
-      "A website without availability makes guests ask before they can book, and many will not. A calendar that is out of date is worse: it invites double bookings and awkward cancellations. Synchronisation methods differ in speed and reliability, so the right approach depends on your booking volume and tools.",
+      "A website without availability makes guests ask before they can book, and many will not. An out-of-date calendar invites double bookings. Asking a guest to send a bank transfer to a stranger is a hard ask. And when the website and the PMS are not connected, someone has to update both until they disagree. Not every system can be connected in every way: what is possible depends on your provider's API access, plan and region, which we check before quoting.",
     youReceive: [
-      "An availability calendar on your property pages",
-      "Synchronisation with your other calendars using a supported method",
-      "A clear explanation of how often each connection updates, and its limits",
-      "Testing with sample reservations in each direction",
-      "Short written instructions for blocking dates and handling changes",
+      "A review of what your booking tool, PMS and payment provider allow on your current plan",
+      "An availability calendar on your property pages, synchronised using the most reliable method available (PMS connection, booking widget or iCal)",
+      "Rates, availability and reservations drawn from your PMS where supported, and website bookings created in it",
+      "Card payments through a provider available in your region, with deposit and balance options where your tools support them",
+      "Confirmation emails for you and the guest",
+      "Testing with sample reservations and test payments in each direction before launch",
+      "A written note of what is synchronised, how often, and what is not, plus short instructions for blocking dates, refunds and payouts",
     ],
     howItWorks: standardProcess(
-      "We review the calendars and software you use, recommend the most reliable connection available, then set it up and test it with sample bookings.",
+      "We check your tools' documentation and plans, recommend the most reliable connection for each part, then set it up and test it end to end with sample bookings and test payments.",
     ),
     toGetStarted: [
       "A list of every channel where the property can be booked",
-      "Access to your calendar export and import settings, or your PMS",
-      "Your minimum-stay, turnover-day and advance-notice rules",
+      "The name and plan of any PMS, channel manager or booking tool you use",
+      "The country your business operates and banks in, and any payment provider account you already have",
+      "Your minimum-stay, turnover-day, deposit, balance and cancellation rules",
     ],
-    seoTitle: "Booking Calendar Integration for Vacation Rental Websites",
+    seoTitle: "Booking Calendar, Payment and PMS Integration",
     seoDescription:
-      "Add a live availability calendar to your vacation rental website and synchronise it with your other booking channels using PMS connections or iCal.",
-  },
-  {
-    slug: "payment-integration",
-    name: "Payment Gateway Integration",
-    short: "Payment integration",
-    summary: "Let guests pay deposits and balances securely on your website.",
-    involves:
-      "We connect a payment provider to your booking flow so guests can pay by card on your website. Card details are handled by the payment provider's own secure systems, not stored on your site. Which providers are available depends on your country, your business type and your booking software.",
-    whoNeedsIt: [
-      "Owners taking direct bookings by bank transfer or invoice",
-      "Operators who want deposits collected at the time of booking",
-      "Businesses whose booking software supports a payment provider they have not yet connected",
-    ],
-    problem:
-      "Asking a guest to send a bank transfer to a stranger is a hard ask, and manual payments take time to chase and reconcile. Card payment through a recognised provider is what guests expect. It is not free: providers charge processing fees, which you should include in your pricing.",
-    youReceive: [
-      "A payment provider connected to your booking or enquiry flow",
-      "Deposit and balance payment options where your tools support them",
-      "Payment confirmation emails for you and the guest",
-      "Test transactions before launch",
-      "Guidance on refunds, disputes and where to find your payouts",
-    ],
-    howItWorks: standardProcess(
-      "We confirm which payment providers are available to you, connect the one you choose, and run test payments through the full booking journey.",
-    ),
-    toGetStarted: [
-      "The country your business operates and banks in",
-      "An existing payment provider account, or willingness to open one in your own name",
-      "Your deposit, balance and cancellation terms",
-    ],
-    seoTitle: "Payment Gateway Integration for Booking Websites",
-    seoDescription:
-      "Secure card payments on your vacation rental website. Deposits, balances and confirmations through a payment provider available in your region.",
-  },
-  {
-    slug: "property-management-system-integration",
-    name: "Property Management System Integration",
-    short: "PMS integration",
-    summary:
-      "Connect your website to the property management system that already runs your rates and availability.",
-    involves:
-      "If you manage your properties in a PMS or channel manager, we connect your website to it so that rates, availability and reservations come from one source. We work with the options your system provides: an API, an official booking widget or engine, or a supported plugin.",
-    whoNeedsIt: [
-      "Property managers already running a PMS or channel manager",
-      "Operators whose website and PMS currently hold separate information",
-      "Businesses about to choose a PMS who want the website considered in that decision",
-    ],
-    problem:
-      "When the website and the PMS are not connected, someone has to update both, and sooner or later they disagree. Not every system can be connected in every way. What is possible depends on your provider's API access, plan and supported connections, which we check before quoting.",
-    youReceive: [
-      "A review of what your PMS allows on your current plan",
-      "Website listings, rates and availability drawn from the PMS where supported",
-      "Reservations from the website created in the PMS where supported",
-      "A written note of what is synchronised, how often, and what is not",
-      "Testing with sample reservations before launch",
-    ],
-    howItWorks: standardProcess(
-      "We check your PMS documentation and plan, confirm what can be connected, then build and test the connection against your real listings.",
-    ),
-    toGetStarted: [
-      "The name of your PMS or channel manager, and your plan",
-      "Whether API access or a booking engine is included",
-      "How many properties and units you manage in it",
-    ],
-    seoTitle: "Property Management System (PMS) Website Integration",
-    seoDescription:
-      "Connect your vacation rental website to your PMS or channel manager so rates, availability and reservations come from one source, where your system supports it.",
+      "Connect your vacation rental website to a live availability calendar, secure card payments and your PMS or channel manager, using iCal, booking widgets or APIs.",
   },
   {
     slug: "website-redesign",

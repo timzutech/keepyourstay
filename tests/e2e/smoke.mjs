@@ -55,8 +55,8 @@ ok(`crawl: ${seen.size} internal URLs reachable`, broken.length === 0, broken.ma
 const required = [
   "/", "/about", "/services", "/portfolio", "/pricing", "/direct-booking", "/savings-calculator", "/blog", "/contact", "/faq",
   "/privacy-policy", "/terms-and-conditions", "/cookie-policy",
-  "/services/vacation-rental-website-design", "/services/direct-booking-websites", "/services/booking-calendar-integration",
-  "/services/payment-integration", "/services/property-management-system-integration", "/services/website-redesign",
+  "/services/vacation-rental-website-design", "/services/direct-booking-websites", "/services/booking-integrations",
+  "/services/website-redesign",
   "/services/seo", "/services/maintenance", "/services/booking-marketing", "/services/multi-property-websites",
 ];
 const missing = required.filter((p) => seen.get(p) !== 200);

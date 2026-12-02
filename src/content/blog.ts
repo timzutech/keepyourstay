@@ -620,10 +620,295 @@ We don't publish fixed prices because the right site for a single cabin and a tw
 
 If you want to explore what a direct booking channel could be worth before deciding, try the [savings calculator](/savings-calculator) with your own figures. When you are ready, you can [request a custom quote](/contact#project).`,
   },
+  {
+    slug: "how-to-add-a-direct-booking-widget-to-your-website",
+    title: "How to Add a Direct Booking Widget to Your Existing Website",
+    excerpt:
+      "You already have a website, but guests can't book on it. Here are the four ways to add booking, what each one needs, and the steps to get it live without breaking anything.",
+    category: cat("direct-bookings"),
+    tags: [tag("Direct bookings"), tag("Website features")],
+    featured: false,
+    published_at: "2026-12-01T09:00:00Z",
+    cover_image: photo(photos.villaBay),
+    cover_alt: "Infinity pool overlooking a blue bay with distant islands",
+    content: `Many owners already have a website. It shows the photos, describes the property and has a contact form. What it doesn't have is a way to book. Guests have to email, wait for a reply and then pay by bank transfer, and plenty of them give up and book somewhere else.
+
+The good news is that you rarely need a new website to fix this. In most cases you can add booking to the site you have.
+
+## First, what a "booking widget" actually is
+
+A booking widget is a small piece of a booking system that sits on your website. Usually it is a date picker and a "Check availability" or "Book now" button. Behind it is a booking engine that knows your availability, your rates and your rules, and takes payment.
+
+The widget is the visible part. The booking engine is what matters. So the first question is not "which widget?" but "where will my availability and rates live?"
+
+## The four ways to add booking
+
+**1. Your PMS or channel manager's booking engine.** If you already use a property management system (PMS) or channel manager, check whether your plan includes a booking engine. Many do. It gives you embed code for a widget, or a link to a hosted booking page, and it already knows your calendar and rates. This is usually the simplest and most reliable option, because there is only one calendar.
+
+**2. A standalone booking engine.** If you don't use a PMS, a dedicated booking tool can hold your availability and rates, sync with your listings by iCal, and give you a widget. Check how often it syncs and what it charges per booking or per month.
+
+**3. A plugin for your website builder.** If your site runs on WordPress or a similar builder, there are booking plugins. They can work well for one or two properties, but you are responsible for updates, security and keeping the calendar in sync.
+
+**4. A request-to-book form.** Not instant booking, but a clear step up from "contact us". The guest picks dates from a live availability calendar and sends a request. You confirm and send a payment link. This suits owners who like to vet guests, and it can be a good first step.
+
+## What you need before you start
+
+- **One source of truth for availability.** Decide which system holds the "real" calendar. Everything else should read from it.
+- **Your rates and rules written down.** Nightly rates, seasonal changes, minimum stays, cleaning fees, deposits, cancellation terms.
+- **A payment provider.** Most booking engines connect to one. You will need an account in your business name.
+- **Access to your website.** The ability to paste embed code into a page, or someone who can.
+
+## Step by step
+
+1. **Choose the booking engine** using the options above. If you have a PMS, start with what it includes.
+2. **Set up your property in it:** photos, rates, rules, taxes and fees. Check the totals a guest sees match what you charge elsewhere.
+3. **Connect your calendars.** Link the booking engine to your other channels so dates block automatically. Our guide on [how booking calendar integration works](/blog/how-booking-calendar-integration-works) and the article on [iCal vs API sync](/blog/ical-vs-api-calendar-sync-for-vacation-rentals) explain the options.
+4. **Connect payments** and decide what is taken at booking (a deposit or the full amount).
+5. **Add the widget to your site.** Put a "Check availability" button in the header so it is visible on every page, and the full widget on each property page.
+6. **Match the look.** Most widgets let you set colours and fonts. A widget that looks bolted on makes guests hesitate.
+7. **Test it properly.** Make a real booking on your phone and on a computer. Check the confirmation emails, the calendar block on every channel, and the payment in your provider's dashboard. Then cancel and refund it.
+
+## Mistakes to avoid
+
+- **Two calendars that both take bookings but don't talk to each other.** This is how double bookings happen.
+- **Hiding the button.** If guests have to scroll to the bottom of a page to find booking, many won't.
+- **Different prices for the same dates with no explanation.** If your direct price is lower because there is no platform service fee, say so plainly.
+- **Sending platform guests to your widget.** A guest who found you on a booking platform should book there. Your widget is for guests who find you on their own: through search, social media, referrals or a past stay.
+
+## When adding a widget isn't enough
+
+If your current site is slow, hard to use on a phone, or built on a system nobody can update, a widget will only go so far. Guests judge the whole page, not just the button. In that case it can be worth looking at a [direct booking website](/services/direct-booking-websites) built around booking from the start.
+
+Either way, start by finding out what your existing tools already include. You may be closer to taking direct bookings than you think. If you want a second opinion on your setup, [tell us what you use](/contact#project) and we'll explain the options.`,
+  },
+  {
+    slug: "ical-vs-api-calendar-sync-for-vacation-rentals",
+    title: "iCal vs API: Which Calendar Sync Is Right for Your Short-Term Rental?",
+    excerpt:
+      "Both keep your calendars in step, but they work very differently. What iCal and API connections actually sync, how fast, and how to choose for your setup.",
+    category: cat("operations"),
+    tags: [tag("Calendars"), tag("Property management systems")],
+    featured: false,
+    published_at: "2026-12-01T09:01:00Z",
+    cover_image: photo(photos.poolLoungers),
+    cover_alt: "Loungers and a parasol beside a pool",
+    content: `If your property is listed in more than one place, every booking has to block the same dates everywhere else. There are two common ways to do that: iCal feeds and API connections. They sound technical, but the difference is simple, and it matters a lot once bookings pick up.
+
+## iCal: a shared list of blocked dates
+
+iCal is a calendar file format. Most booking platforms give each listing an iCal link: a web address that lists the dates that are booked or blocked. You copy that link into your other calendars, and they copy theirs into yours. Each one checks the others on a schedule.
+
+**What iCal syncs:** blocked dates. That's it.
+
+**What it doesn't sync:** prices, minimum stays, guest names, number of guests, or booking details. Each channel still needs its own rates and rules, set by hand.
+
+**How fast:** each platform decides how often it checks the feeds. That can be anywhere from minutes to a few hours, and you don't control it. In that gap, the same dates can be booked twice.
+
+**Cost and effort:** free and quick to set up. Almost every platform and booking tool supports it.
+
+## API: systems talking to each other directly
+
+An API connection lets two systems exchange information directly, usually through a property management system (PMS) or channel manager that is an approved partner of the booking platforms.
+
+**What an API syncs:** usually availability, rates, minimum stays and other restrictions, and reservations with guest details. You change a price once and it updates everywhere.
+
+**How fast:** typically close to real time, so the double-booking window is much smaller.
+
+**Cost and effort:** you need software that offers the connection, which usually means a monthly subscription. Some platforms only give API access to approved partners, so you connect through them rather than directly.
+
+## Side by side
+
+| | iCal | API (through a PMS or channel manager) |
+|---|---|---|
+| Syncs | Blocked dates only | Dates, rates, rules, reservations |
+| Speed | Minutes to hours, set by each platform | Usually near real time |
+| Double-booking risk | Higher, especially with busy calendars | Lower |
+| Cost | Free | Usually a subscription |
+| Setup | Copy and paste links | Connect accounts, map properties, check settings |
+
+## Which one is right for you?
+
+**iCal is usually fine if** you have one or two properties, list on two or three channels, take a modest number of bookings, and don't mind updating prices on each channel yourself. Add a buffer where you can, and check your calendars after any booking for the next few days.
+
+**An API connection is worth it if** you manage several properties, list on many channels, take frequent or last-minute bookings, or change prices often. The time saved on manual updates, and the double bookings avoided, usually justify the subscription.
+
+**Many owners start with iCal** and move to a PMS or channel manager as the business grows. That's a sensible path.
+
+## What this means for your own website
+
+Your direct booking website needs to be part of the same sync. If you use a PMS, the cleanest setup is a website whose availability and rates come from the PMS, so there is one source of truth. If you don't, your website's booking tool can exchange iCal feeds with your listings like any other channel.
+
+Whichever you use, test it: make a booking in one place and watch the dates disappear everywhere else, and time how long it takes. Our guide on [how booking calendar integration works](/blog/how-booking-calendar-integration-works) covers the setup in more detail, and we can [connect your calendar, payments and PMS](/services/booking-integrations) for you.`,
+  },
+  {
+    slug: "does-a-vacation-rental-website-need-a-blog-for-seo",
+    title: "Does Your Vacation Rental Website Need a Blog for SEO?",
+    excerpt:
+      "Short answer: not on day one. What to get right before you write a single post, which articles actually bring guests, and how often to publish.",
+    category: cat("seo-and-marketing"),
+    tags: [tag("SEO"), tag("Google")],
+    featured: false,
+    published_at: "2026-12-01T09:02:00Z",
+    cover_image: photo(photos.scottishCottage),
+    cover_alt: "Grey and white cottage in a green field",
+    content: `"You need a blog for SEO" is one of the most repeated pieces of advice in website marketing. For a vacation rental it is half true. A blog can bring guests to your site, but only once the basics are in place, and only if you write the right things.
+
+## Short answer
+
+You don't need a blog to start. You need a few well-built pages that match what guests search for. A blog becomes useful after that, as a way to reach people who are planning a trip to your area but haven't chosen where to stay.
+
+## What to get right first
+
+These do more for a rental's search visibility than any blog post:
+
+1. **A page for each property** with a clear title, real photos, the number of bedrooms and guests, the location and what's nearby. Write it the way guests search: "4-bedroom lake cabin with hot tub near [town]", not "Welcome to our little slice of paradise".
+2. **Your property name searchable.** When a past guest or a friend of a guest searches for your property's name, your site should be the first result.
+3. **A Google Business Profile** if your property type and location allow one. It often brings visitors faster than any article.
+4. **A location page** about your area: how to get there, what's within walking distance, when to visit.
+5. **The technical basics:** fast pages, good on a phone, connected to Google Search Console.
+
+Our guide to [improving vacation rental SEO](/blog/how-to-improve-vacation-rental-seo) covers these in more detail.
+
+## When a blog helps
+
+Travellers search long before they book. They look up "things to do in [town] with kids", "best walks near [lake]" or "where to stay for [festival]". None of those searches mention a rental, but the people searching are your future guests.
+
+A blog lets you answer those questions. The articles that work best for rentals are:
+
+- **Local guides** written from real experience: your favourite beaches, restaurants, walks, rainy-day options.
+- **Event and season pages:** festivals, races, weddings at nearby venues, ski season, school holidays.
+- **Practical trip planning:** getting there without a car, travelling with a dog, what to pack for the area.
+- **Questions guests ask you** before they book. If three guests asked, more are searching.
+
+Each article should link naturally to the property that suits that trip.
+
+## What doesn't help
+
+- **Generic travel content** that could be about anywhere ("10 tips for a relaxing holiday"). Big travel sites already own those searches.
+- **Thin posts written for keywords,** including unedited AI text. Google is good at spotting pages that say nothing new, and guests leave them quickly.
+- **News about your property** ("New towels this season!"). Fine for social media or an email to past guests, but nobody searches for it.
+
+## How often to post
+
+Consistency beats volume. One genuinely useful article a month, kept up for a year, is worth far more than ten rushed posts in the first week. Update your best articles each season, because dates, prices and opening hours change.
+
+## How long it takes
+
+Expect months, not weeks. New articles often take three to six months to settle in search results, and new websites take longer than established ones. A blog is a long-term asset that keeps bringing visitors while your listings handle short-term demand.
+
+## The bottom line
+
+Build the property pages, location page and Google profile first. Then write about your area for the people planning to visit it. If you would rather have this planned and written for you, see our [direct booking marketing](/services/booking-marketing) service or [how we get guests to your website](/marketing).`,
+  },
+  {
+    slug: "tools-to-set-up-direct-booking-on-your-website",
+    title: "Tools to Set Up Direct Booking on Your Vacation Rental Website",
+    excerpt:
+      "The types of tools you need to take bookings on your own site, what each one does, and how to choose without paying for features you won't use.",
+    category: cat("direct-bookings"),
+    tags: [tag("Direct bookings"), tag("Getting started")],
+    featured: false,
+    published_at: "2026-12-01T09:03:00Z",
+    cover_image: photo(photos.villaWhite),
+    cover_alt: "White villa and pool in early morning light",
+    content: `Taking bookings on your own website needs a few tools working together. None of them is complicated on its own, but the choices can be confusing because many products overlap. This guide sorts them by the job they do, so you can see what you actually need.
+
+## The five jobs
+
+Every direct booking setup has to do five things:
+
+1. **Show the property:** the website itself.
+2. **Know what's available:** a calendar that stays in step with your other channels.
+3. **Work out the price:** rates, fees, minimum stays, discounts.
+4. **Take the booking and payment:** the checkout.
+5. **Send the right messages:** confirmations, reminders, check-in details.
+
+Some tools do all five. Some do one. The right mix depends on how many properties you have and what you already use.
+
+## 1. All-in-one property management systems (PMS)
+
+A PMS runs your calendar, rates and messages across every channel, and many include a booking engine and sometimes a basic website builder. Well-known examples include Lodgify, Hostaway, Guesty, OwnerRez and Hospitable, among many others.
+
+**Good for:** owners with several properties or several channels, and anyone who wants one place to manage everything.
+
+**Check:** whether the booking engine is included in your plan or costs extra, whether there is a per-booking fee, which payment providers it supports in your country, and whether you can use the booking engine on your own custom website rather than only on its builder.
+
+## 2. Standalone booking engines
+
+These handle availability, pricing and checkout, and sync with your listings, without the full set of PMS features.
+
+**Good for:** owners with one or two properties who want direct booking without a full PMS.
+
+**Check:** how often it syncs with your listings (iCal or API), and how it charges.
+
+## 3. Website builders and plugins
+
+If you already have a site on WordPress, Squarespace, Wix or similar, booking plugins and integrations can add a calendar and checkout.
+
+**Good for:** owners comfortable maintaining their own site.
+
+**Check:** who keeps the plugin updated, how it syncs calendars, and whether it handles taxes and deposits the way you need.
+
+## 4. Payment providers
+
+Card payments are usually handled by a payment provider such as Stripe, PayPal or Square, connected through your booking tool. The provider stores card details securely, so your website never does.
+
+**Check:** availability in your country and currency, processing fees (they apply to every direct booking, so include them in your pricing), and how refunds and disputes work.
+
+## 5. Calendar sync
+
+If your tools don't share one calendar through an API, they will exchange iCal feeds. Read [iCal vs API: which calendar sync is right for you](/blog/ical-vs-api-calendar-sync-for-vacation-rentals) before you rely on it for a busy calendar.
+
+## How to choose
+
+**One property, a few channels, modest volume:** a standalone booking engine or your website builder's booking option, with iCal sync and a payment provider. Keep it simple.
+
+**Several properties or many channels:** a PMS with a booking engine, connected to a website that reads availability and rates from it. One source of truth saves hours and prevents double bookings.
+
+**Already using a PMS:** start with its booking engine. It is almost always cheaper and more reliable than adding a second system.
+
+Whichever you pick, check the total cost (subscription, per-booking fees and payment processing), not just the headline price. Our [savings calculator](/savings-calculator) helps you compare that with the platform fees you pay now.
+
+## Tools are half of it
+
+The tools let guests book. They don't bring guests to your site. That takes search visibility, a Google Business Profile, returning guests and some marketing. See [how guests find your website](/marketing).
+
+If you'd like help choosing and connecting the tools, that's what our [calendar, payment and PMS integration](/services/booking-integrations) service is for. And if you're starting from scratch, read [how to build a direct booking website](/blog/how-to-build-a-direct-booking-website).`,
+  },
 ];
+
+// Search titles and descriptions that differ from the on-page title, written
+// for the searches these articles already appear for. Mirrored in Supabase.
+export const seoOverrides: Record<string, { title: string; description: string }> = {
+  "do-i-need-a-website-for-my-airbnb": {
+    title: "Do I Need a Website for My Airbnb? (Honest Answer)",
+    description:
+      "When an Airbnb host needs their own website, when they don't, and what a website can and can't do for your bookings. A plain answer with no sales pitch.",
+  },
+  "direct-bookings-vs-third-party-booking-platforms": {
+    title: "Direct Booking vs Airbnb and Vrbo: Pros and Cons",
+    description:
+      "The difference between direct booking and third-party rental sites like Airbnb and Vrbo: fees, guest relationship, control and risk, and the mix that suits most owners.",
+  },
+  "how-multi-property-owners-can-organize-their-online-presence": {
+    title: "Website for Multiple Rental Properties: How to Organize It",
+    description:
+      "One website or several, one brand or many? A practical way for multi-property owners and managers to organize their online presence.",
+  },
+  "website-features-every-vacation-rental-business-needs": {
+    title: "Vacation Rental Website Features: A Practical Checklist",
+    description:
+      "The features your vacation rental website needs on day one, what to add next, and what you can safely leave out. A checklist for owners and managers.",
+  },
+  "how-to-build-trust-on-a-direct-booking-website": {
+    title: "How to Make Guests Trust Your Direct Booking Website",
+    description:
+      "Guests hesitate to pay an owner directly. The trust signals they look for on a direct booking website, from secure payment to reviews and clear policies.",
+  },
+};
 
 export const seedPosts: Post[] = seeds.map((s) => ({
   ...s,
-  seo_title: null,
-  seo_description: null,
+  seo_title: seoOverrides[s.slug]?.title ?? null,
+  seo_description: seoOverrides[s.slug]?.description ?? null,
 }));

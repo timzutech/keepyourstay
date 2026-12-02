@@ -18,8 +18,13 @@ const nextConfig: NextConfig = {
   // In production, send visitors and crawlers on any *.vercel.app address to
   // the real domain so search engines index one copy of the site.
   async redirects() {
-    if (process.env.VERCEL_ENV !== "production") return [];
+    // Old service pages merged into one integration page.
+    const merged = ["booking-calendar-integration", "payment-integration", "property-management-system-integration"].map(
+      (slug) => ({ source: `/services/${slug}`, destination: "/services/booking-integrations", permanent: true }),
+    );
+    if (process.env.VERCEL_ENV !== "production") return merged;
     return [
+      ...merged,
       {
         source: "/:path*",
         has: [{ type: "host", value: ".*\\.vercel\\.app" }],

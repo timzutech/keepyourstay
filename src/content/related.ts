@@ -4,18 +4,22 @@
 export const articleServices: Record<string, string[]> = {
   "why-vacation-rental-owners-need-their-own-website": ["vacation-rental-website-design", "direct-booking-websites"],
   "direct-bookings-vs-third-party-booking-platforms": ["direct-booking-websites", "booking-marketing"],
-  "how-to-build-a-direct-booking-website": ["direct-booking-websites", "booking-calendar-integration", "payment-integration"],
-  "how-booking-calendar-integration-works": ["booking-calendar-integration", "property-management-system-integration"],
+  "how-to-build-a-direct-booking-website": ["direct-booking-websites", "booking-integrations"],
+  "how-booking-calendar-integration-works": ["booking-integrations"],
   "how-to-improve-vacation-rental-seo": ["seo", "booking-marketing"],
   "what-guests-expect-from-a-vacation-rental-website": ["vacation-rental-website-design", "website-redesign"],
   "how-multi-property-owners-can-organize-their-online-presence": [
     "multi-property-websites",
-    "property-management-system-integration",
+    "booking-integrations",
   ],
-  "how-to-build-trust-on-a-direct-booking-website": ["direct-booking-websites", "payment-integration"],
+  "how-to-build-trust-on-a-direct-booking-website": ["direct-booking-websites", "booking-integrations"],
   "website-features-every-vacation-rental-business-needs": ["vacation-rental-website-design", "maintenance"],
   "do-i-need-a-website-for-my-airbnb": ["vacation-rental-website-design", "direct-booking-websites"],
   "how-much-does-a-vacation-rental-website-cost": ["vacation-rental-website-design", "website-redesign", "maintenance"],
+  "how-to-add-a-direct-booking-widget-to-your-website": ["direct-booking-websites", "booking-integrations"],
+  "ical-vs-api-calendar-sync-for-vacation-rentals": ["booking-integrations", "multi-property-websites"],
+  "does-a-vacation-rental-website-need-a-blog-for-seo": ["seo", "booking-marketing"],
+  "tools-to-set-up-direct-booking-on-your-website": ["direct-booking-websites", "booking-integrations"],
 };
 
 export const servicesForArticle = (articleSlug: string) => articleServices[articleSlug] ?? [];
